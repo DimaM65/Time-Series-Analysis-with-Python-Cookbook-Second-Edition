@@ -8,13 +8,11 @@ aiohttp==3.13.0
     #   fsspec
 aiosignal==1.4.0
     # via aiohttp
-appnope==0.1.4
-    # via ipykernel
 asttokens==3.0.0
     # via stack-data
 attrs==25.4.0
     # via aiohttp
-certifi==2025.10.5
+certifi==2026.10.18
     # via requests
 charset-normalizer==3.4.3
     # via requests
@@ -24,6 +22,12 @@ comm==0.2.3
     # via ipykernel
 contourpy==1.3.3
     # via matplotlib
+cuda-bindings==13.5.1
+    # via torch
+cuda-pathfinder==1.10.2
+    # via cuda-bindings
+cuda-toolkit==13.0.3.0
+    # via torch
 cycler==0.12.1
     # via matplotlib
 darts==0.38.0
@@ -34,9 +38,9 @@ decorator==5.2.1
     # via ipython
 executing==2.2.1
     # via stack-data
-filelock==3.19.1
+filelock==4.3.0
     # via torch
-fonttools==4.60.1
+fonttools==4.60.2
     # via matplotlib
 frozenlist==1.8.0
     # via
@@ -132,6 +136,49 @@ numpy==2.3.3
     #   torchmetrics
     #   xarray
     #   xgboost
+nvidia-cublas==13.1.1.3
+    # via
+    #   cuda-toolkit
+    #   nvidia-cudnn-cu13
+    #   nvidia-cusolver
+nvidia-cuda-cupti==13.0.85
+    # via cuda-toolkit
+nvidia-cuda-nvrtc==13.0.88
+    # via
+    #   cuda-toolkit
+    #   nvidia-cublas
+nvidia-cuda-runtime==13.0.96
+    # via cuda-toolkit
+nvidia-cudnn-cu13==9.20.0.48
+    # via torch
+nvidia-cufft==12.0.0.61
+    # via cuda-toolkit
+nvidia-cufile==1.15.1.6
+    # via cuda-toolkit
+nvidia-curand==10.4.0.35
+    # via cuda-toolkit
+nvidia-cusolver==12.0.4.66
+    # via cuda-toolkit
+nvidia-cusparse==12.6.3.3
+    # via
+    #   cuda-toolkit
+    #   nvidia-cusolver
+nvidia-cusparselt-cu13==0.8.1
+    # via torch
+nvidia-nccl-cu12==2.27.3
+    # via xgboost
+nvidia-nccl-cu13==2.29.7
+    # via torch
+nvidia-nvjitlink==13.5.79
+    # via
+    #   cuda-toolkit
+    #   nvidia-cufft
+    #   nvidia-cusolver
+    #   nvidia-cusparse
+nvidia-nvshmem-cu13==3.4.5
+    # via torch
+nvidia-nvtx==13.0.85
+    # via cuda-toolkit
 packaging==25.0
     # via
     #   ipykernel
@@ -160,9 +207,9 @@ patsy==1.0.1
     # via statsmodels
 pexpect==4.9.0
     # via ipython
-pillow==11.3.0
+pillow==13.0.0
     # via matplotlib
-pip==25.2
+pip==26.2
     # via pipdeptree
 pipdeptree==2.28.0
     # via -r requirements.in
@@ -227,7 +274,7 @@ scipy==1.16.2
     #   xgboost
 seaborn==0.13.2
     # via -r requirements.in
-setuptools==80.9.0
+setuptools==84.1.0
     # via
     #   lightning-utilities
     #   torch
@@ -249,14 +296,14 @@ tensorboardx==2.6.4
     # via darts
 threadpoolctl==3.6.0
     # via scikit-learn
-torch==2.8.0
+torch==2.13.0
     # via
     #   darts
     #   pytorch-lightning
     #   torchmetrics
 torchmetrics==1.8.2
     # via pytorch-lightning
-tornado==6.5.2
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
@@ -272,6 +319,8 @@ traitlets==5.14.3
     #   jupyter-client
     #   jupyter-core
     #   matplotlib-inline
+triton==3.7.1
+    # via torch
 typing-extensions==4.15.0
     # via
     #   darts
@@ -281,7 +330,7 @@ typing-extensions==4.15.0
     #   torch
 tzdata==2025.2
     # via pandas
-urllib3==2.5.0
+urllib3==2.8.0
     # via requests
 wcwidth==0.2.14
     # via prompt-toolkit
